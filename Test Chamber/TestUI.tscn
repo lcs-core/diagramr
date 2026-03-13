@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://30foww5ubxty"]
+
+[node name="Control" type="Control" unique_id=2112414556]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ContentVBox" type="VBoxContainer" parent="." unique_id=305162134]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="ButtonPanelCon" type="PanelContainer" parent="ContentVBox" unique_id=1655479966]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="MarginVBox" type="VBoxContainer" parent="ContentVBox/ButtonPanelCon" unique_id=1809172672]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="Panel" type="Panel" parent="ContentVBox/ButtonPanelCon/MarginVBox" unique_id=1622619210]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 4.0
+
+[node name="MarginContainer" type="MarginContainer" parent="ContentVBox/ButtonPanelCon/MarginVBox" unique_id=1607350695]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="SeparatorPanel" type="Panel" parent="ContentVBox/ButtonPanelCon/MarginVBox/MarginContainer" unique_id=1940778818]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 4.0
+
+[node name="EnvironmentPanCon" type="PanelContainer" parent="ContentVBox" unique_id=749738196]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 2.83

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dx511ibqs5xrp"]
+
+[ext_resource type="Script" uid="uid://c3ovyssxxgxvr" path="res://Test Chamber/object_boundry.gd" id="1_lbjuu"]
+
+[node name="ObjectBoundry" type="Node2D" unique_id=1272409963]
+script = ExtResource("1_lbjuu")
